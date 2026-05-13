@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Azure Atelier | 蓝调高级珠宝</title>
+    <meta
+      name="description"
+      content="Azure Atelier 蓝色主题珠宝电商网站，精选钻石、蓝宝石、珍珠与白金首饰。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Azure Atelier 首页">
+        <span class="brand-mark">A</span>
+        <span>
+          <strong>Azure Atelier</strong>
+          <small>Fine Jewelry</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#collection">系列</a>
+        <a href="#products">珠宝</a>
+        <a href="#service">服务</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" id="wishlistButton" title="查看收藏" aria-label="查看收藏">
+          <i data-lucide="heart"></i>
+          <span id="wishlistCount">0</span>
+        </button>
+        <button class="cart-button" type="button" id="cartButton" aria-label="打开购物车">
+          <i data-lucide="shopping-bag"></i>
+          <span>购物车</span>
+          <strong id="cartCount">0</strong>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="蓝色主题珠宝精选">
+        <img class="hero-image" src="assets/hero-jewelry-blue.png" alt="蓝色陈列台上的钻戒、蓝宝石耳饰、珍珠与白金项链" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">SAPPHIRE SEASON</p>
+          <h1>蓝调光影里的高级珠宝</h1>
+          <p>
+            白金、钻石、蓝宝石与珍珠，以清冷蓝色调重新排列日常的仪式感。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#products">
+              <span>选购新品</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a class="secondary-link" href="#collection">查看系列</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="utility-strip" aria-label="购物服务">
+        <article>
+          <i data-lucide="badge-check"></i>
+          <span>GIA 证书严选</span>
+        </article>
+        <article>
+          <i data-lucide="truck"></i>
+          <span>顺丰保价配送</span>
+        </article>
+        <article>
+          <i data-lucide="sparkles"></i>
+          <span>免费清洁保养</span>
+        </article>
+        <article>
+          <i data-lucide="shield-check"></i>
+          <span>7 天安心试戴</span>
+        </article>
+      </section>
+
+      <section class="collection-band" id="collection" aria-label="珠宝系列">
+        <div class="section-heading">
+          <p class="eyebrow">COLLECTIONS</p>
+          <h2>按场景挑选</h2>
+        </div>
+        <div class="collection-grid">
+          <button class="collection-tile active" type="button" data-filter="all">
+            <span>全部珠宝</span>
+            <small>日常到订婚</small>
+          </button>
+          <button class="collection-tile" type="button" data-filter="ring">
+            <span>戒指</span>
+            <small>钻戒与蓝宝石戒</small>
+          </button>
+          <button class="collection-tile" type="button" data-filter="necklace">
+            <span>项链</span>
+            <small>锁骨链与吊坠</small>
+          </button>
+          <button class="collection-tile" type="button" data-filter="earring">
+            <span>耳饰</span>
+            <small>通勤与晚宴</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="shop-layout" id="products" aria-label="商品列表">
+        <aside class="shop-panel" aria-label="商品筛选">
+          <div class="section-heading compact">
+            <p class="eyebrow">SHOP</p>
+            <h2>蓝色精选</h2>
+          </div>
+          <label class="search-box">
+            <i data-lucide="search"></i>
+            <input id="searchInput" type="search" placeholder="搜索蓝宝石、珍珠、戒指" />
+          </label>
+
+          <div class="filter-group" aria-label="品类筛选">
+            <button class="filter-chip active" type="button" data-filter="all">全部</button>
+            <button class="filter-chip" type="button" data-filter="ring">戒指</button>
+            <button class="filter-chip" type="button" data-filter="necklace">项链</button>
+            <button class="filter-chip" type="button" data-filter="earring">耳饰</button>
+            <button class="filter-chip" type="button" data-filter="bracelet">手链</button>
+          </div>
+
+          <label class="select-label">
+            <span>排序</span>
+            <select id="sortSelect">
+              <option value="featured">推荐优先</option>
+              <option value="price-low">价格从低到高</option>
+              <option value="price-high">价格从高到低</option>
+              <option value="new">新品优先</option>
+            </select>
+          </label>
+
+          <div class="consult-card" id="service">
+            <i data-lucide="gem"></i>
+            <h3>一对一选款</h3>
+            <p>提供戒围、预算、场景与宝石偏好建议，适合订婚、纪念日与礼物采购。</p>
+            <a href="mailto:concierge@azure-atelier.example">预约顾问</a>
+          </div>
+        </aside>
+
+        <div class="product-area">
+          <div class="product-toolbar">
+            <p id="resultCount">正在载入商品</p>
+            <div class="view-toggle" aria-label="视图切换">
+              <button class="icon-button active" type="button" data-view="grid" title="网格视图" aria-label="网格视图">
+                <i data-lucide="layout-grid"></i>
+              </button>
+              <button class="icon-button" type="button" data-view="list" title="列表视图" aria-label="列表视图">
+                <i data-lucide="list"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="购物车" aria-hidden="true">
+      <header>
+        <div>
+          <p class="eyebrow">CART</p>
+          <h2>购物车</h2>
+        </div>
+        <button class="icon-button" type="button" id="closeCart" title="关闭购物车" aria-label="关闭购物车">
+          <i data-lucide="x"></i>
+        </button>
+      </header>
+      <div class="cart-items" id="cartItems"></div>
+      <footer>
+        <div class="cart-total">
+          <span>小计</span>
+          <strong id="cartTotal">¥0</strong>
+        </div>
+        <button class="checkout-button" type="button">预约门店试戴</button>
+      </footer>
+    </aside>
+
+    <template id="productTemplate">
+      <article class="product-card">
+        <button class="wish-button" type="button" title="收藏商品" aria-label="收藏商品">
+          <i data-lucide="heart"></i>
+        </button>
+        <div class="product-visual" aria-hidden="true">
+          <span class="jewel-piece"></span>
+          <span class="gem-dot one"></span>
+          <span class="gem-dot two"></span>
+        </div>
+        <div class="product-info">
+          <div>
+            <p class="product-tag"></p>
+            <h3></h3>
+          </div>
+          <p class="product-desc"></p>
+          <div class="product-meta">
+            <strong class="product-price"></strong>
+            <button class="add-button" type="button">
+              <i data-lucide="plus"></i>
+              <span>加入</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
